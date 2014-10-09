@@ -3,7 +3,7 @@ Installation
 
 Please use which ever is more comfortable:
 
-- [Download (v2.0.0)](https://github.com/julianlloyd/scrollReveal.js/archive/master.zip)
+- [Download ZIP](https://github.com/julianlloyd/scrollReveal.js/archive/master.zip)
 - `git clone https://github.com/julianlloyd/scrollReveal.js.git`
 - `bower install scrollReveal.js`
 
