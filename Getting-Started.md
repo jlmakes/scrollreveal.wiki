@@ -46,7 +46,7 @@ You guessed it, the `data-sr` attribute is waiting for _you_ to describe the typ
 What you enter into the `data-sr` attribute is parsed for specific words:
 
 - **Keywords** that expect to be followed by a **value**. (e.g. move 50px)
-- **Sugar** (optional) for fun and easy comprehension. (e.g. and, then, please, etc.)
+- **Sugar** (optional) for fun and comprehension. (e.g. and, then, please, etc.)
 
 ***
 
