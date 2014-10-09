@@ -3,8 +3,8 @@ Installation
 
 Please use which ever is more comfortable:
 
-- **.ZIP** &nbsp;&nbsp;&nbsp; — [Download (v2.0.0)](https://github.com/julianlloyd/scrollReveal.js/archive/master.zip)
-- **Git** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; — `git clone https://github.com/julianlloyd/scrollReveal.js.git`
+- **ZIP** — [Download (v2.0.0)](https://github.com/julianlloyd/scrollReveal.js/archive/master.zip)
+- **Git** — `git clone https://github.com/julianlloyd/scrollReveal.js.git`
 - **Bower** — `bower install scrollReveal.js`
 
 Once you’ve got `scrollReveal.min.js` into your project’s JavaScript directory, just instantiate it.
