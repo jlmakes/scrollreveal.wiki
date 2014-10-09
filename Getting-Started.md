@@ -7,7 +7,7 @@ Please use which ever is more comfortable:
 - `git clone https://github.com/julianlloyd/scrollReveal.js.git`
 - `bower install scrollReveal.js`
 
-Once you’ve got `scrollReveal.min.js` into your project’s JavaScript directory, just instantiate it.
+Once you’ve got `scrollReveal.min.js` into your project’s JavaScript directory, let’s instantiate it!
 
 ```html
 <!DOCTYPE html>
