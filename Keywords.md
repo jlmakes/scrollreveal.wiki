@@ -45,7 +45,7 @@ The `scale` keyword allows you to change your elements size during reveal animat
 <div data-sr='scale down 20%'> Bar </div>
 ```
 
-**Note:** Using `up` and `down` modifiers will change the scale direction (see above), but are not required; if a direction modifier is omitted, `scale` will still work, but animations will use the scale direction specified in configuration (`up` by default).
+**Note:** Using `up` and `down` modifiers will change the scale direction (see above), but are not required; if a direction modifier is omitted, `scale` will still work, but the default scale direction (up) will be used for animation.
 
 ```html
 <!-- Scale 80% to 100% -->
@@ -58,7 +58,7 @@ The `wait` keyword delays the start of reveal animations.
 ```html
 <div data-sr='wait 0.5s'> Foo </div>
 ```
-**Note:** Specifying an animation delay will delay that elements animation *once* by default. You can configure different behavior, such as delay every time or only on page load. (See [Configuration])
+**Note:** Delay affects animation *once* by default. You can configure different behavior, such as always delay or only on page load. (See [Configuration](https://github.com/julianlloyd/scrollReveal.js/wiki/Configuration).)
 
 #### Reset
 The `reset` keyword controls whether or not reveal animations replay.
