@@ -3,25 +3,40 @@ Defaults
 All animations use the default configuration, unless otherwise overwritten by keywords inside a `data-sr` attribute. Let’s take a look at the entire scrollReveal.js default config object.
 
 ```JavaScript
-var config = {
+defaults: {
 
   enter:    'bottom',
   move:     '8px',
   over:     '0.6s',
   wait:     '0s',
   easing:   'ease',
+
   scale:    { direction: 'up', power: '5%' },
+
   opacity:  0,
   mobile:   false,
   reset:    false,
-  viewport: window.document.documentElement,
+  viewport: window.document.documentElement, // <HTML> element by default.
+
+  /**
+   *       'always' — delay every time an animation resets
+   *       'once'   — delay only the first time an animation reveals
+   *       'onload' - delay only for animations triggered by self.init()
+   */
   delay:    'once',
-  vFactor:   0.60,
-  complete: function( el ) {}
+
+  /**
+   *        vFactor changes when an element is considered in the viewport;
+   *        the default requires 60% of an element be visible.
+   */
+  vFactor:  0.60,
+
+  complete: function( el ) {} // Note: reset animations do not complete.
 }
 ```
-#### How to Use
-Just pass your `config` object to the scrollReveal constructor.
+### Using Your Own
+Simple, just pass your own `config` object to the scrollReveal constructor. Whatever you supply will override scrollReveal’s defaults.
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -47,16 +62,34 @@ Just pass your `config` object to the scrollReveal constructor.
 </html>
 ```
 
+***
+
 Taking a Closer Look
 --------------------
 #### Opacity
-* `config.opacity` sets the starting opacity of your reveal animations.
+* `config.opacity` expects **Float**
+ * Sets the starting opacity of all reveal animations.
+```javascript
+config = { opacity: 1 } // No fade effect.
+```
 
 #### Mobile
-* `true` enables reveal animations on mobile devices.
-* `false` disables reveal animations on mobile devices.
+* `config.mobile` expects **Boolean**
+ * `true` &nbsp;&nbsp;— Animations trigger on mobile devices.
+ * `false` — No animation on mobile.
+```javascript
+config = { mobile: false }
+```
+>**Note:** Mobile scroll events don’t play nice. scrollReveal works on mobile, but animations pause during scrolling. For many cases it may not be a problem, but this a known issue of mobile browsers.
 
 #### Reset
+* `config.reset` expects **Boolean**
+ * `true` &nbsp;&nbsp;— Animations replay each time they enter the viewport.
+ * `false` — Animations occur only once.
+```javascript
+config = { reset: false }
+```
+
 #### Viewport
 #### Delay
 #### vFactor
