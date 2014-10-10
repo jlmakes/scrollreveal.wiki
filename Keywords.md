@@ -38,17 +38,17 @@ The `over` keyword sets the duration (in seconds) of your animation.
 The `scale` keyword allows you to change your elements size during reveal animations.
 
 ```html
-<!-- Scale 80% to 100% -->
+<!-- Scales 80% to 100% -->
 <div data-sr='scale up 20%'> Foo </div>
 
-<!-- Scale 120% to 100% -->
+<!-- Scales 120% to 100% -->
 <div data-sr='scale down 20%'> Bar </div>
 ```
 
-**Note:** Using `up` and `down` modifiers will change the scale direction (see above), but are not required; if a direction modifier is omitted, `scale` will still work, but the default scale direction (up) will be used for animation.
+**Note:** Using `up` and `down` modifiers will change the scale direction, but are not required. If the modifier is omitted, `scale` will still work, but the default scale direction (up) will be used for animation.
 
 ```html
-<!-- Scale 80% to 100% -->
+<!-- Scales 80% to 100% -->
 <div data-sr='scale 20%'> Baz </div>
 ```
 
