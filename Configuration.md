@@ -90,6 +90,10 @@ config = { mobile: false }
 config = { reset: false }
 ```
 
+***
+
+_Coming soon…_
+
 #### Viewport
 #### Delay
 #### vFactor
@@ -97,4 +101,4 @@ config = { reset: false }
 
 ***
 
-### Recommended Next: [Tips →](https://github.com/julianlloyd/scrollReveal.js/wiki/Tips)
+### Recommended Next: Tips →
