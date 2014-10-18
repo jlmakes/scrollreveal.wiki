@@ -45,7 +45,7 @@ The `scale` keyword allows you to change your elements size during reveal animat
 <div data-sr='scale down 20%'> Bar </div>
 ```
 
-**Note:** Using `up` and `down` modifiers will change the scale direction, but are not required. If the modifier is omitted, `scale` will still work, but the default scale direction (up) will be used for animation.
+>**Note:** Using `up` and `down` modifiers will change the scale direction, but are not required. If the modifier is omitted, `scale` will still work, but the default scale direction (up) will be used for animation.
 
 ```html
 <!-- Scales 80% to 100% -->
