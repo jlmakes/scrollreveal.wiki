@@ -121,8 +121,10 @@ var config = { vFactor: 0.60 }
 > **Note:** Animations that use `reset` do not complete.
 
 ```javascript
-var config = { complete: function( el ) {
-  el.setAttribute('foo');
+var config = { 
+  complete: function( el ) {
+    el.setAttribute('foo');
+  }
 }
 ```
 ***
