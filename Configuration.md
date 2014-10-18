@@ -70,7 +70,8 @@ Taking a Closer Look
 * `config.opacity` expects **Float**
  * Sets the starting opacity of all reveal animations.
 ```javascript
-config = { opacity: 1 } // No fade effect.
+            // opacity: 0   // Default value.
+var config = { opacity: 1 } // No fade effect.
 ```
 
 #### Mobile
@@ -78,7 +79,7 @@ config = { opacity: 1 } // No fade effect.
  * `true` &nbsp;&nbsp;— Animations trigger on mobile devices.
  * `false` — No animation on mobile.
 ```javascript
-config = { mobile: false }
+var config = { mobile: false }
 ```
 >**Note:** Mobile scroll events don’t play nice. scrollReveal works on mobile, but animations pause during scrolling. For many cases it may not be a problem, but this a known issue of mobile browsers.
 
@@ -87,18 +88,41 @@ config = { mobile: false }
  * `true` &nbsp;&nbsp;— Animations replay each time they enter the viewport.
  * `false` — Animations occur only once.
 ```javascript
-config = { reset: false }
+var config = { reset: false }
 ```
 
-***
-
-_Coming soon…_
-
 #### Viewport
-#### Delay
-#### vFactor
-#### Complete
+* `config.viewport` expects **Node**
+```javascript
+var config = { viewport: document.getElementById('my-container') }
+```
 
+#### Delay
+* `config.delay` expects **String**
+   * `always` — delay every time an animation resets.
+   * `once`   — delay only the first time an animation reveals.
+   * `onload` - delay only for animations triggered by self.init().
+```javascript
+var config = { delay: 'once' }
+```
+
+#### vFactor
+* `config.vFactor` expects **Float**
+  * vFactor changes when an element is considered in the viewport.
+```javascript
+var config = { vFactor: 0.60 }
+              // requires 60% of an element be 
+              // visible to trigger animation.
+```
+#### Complete
+* `config.complete` expects **Function**
+  * A callback function that fires when an animation completes.
+> **Note:** Animations that use `reset` do not complete.
+```javascript
+var config = { complete: function( el ) {
+  el.setAttribute('foo');
+}
+```
 ***
 
-### Recommended Next: Tips →
+### Recommended Next: [Tips →](https://github.com/julianlloyd/scrollReveal.js/wiki/Tips)
