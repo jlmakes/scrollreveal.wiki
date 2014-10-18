@@ -58,7 +58,8 @@ The `wait` keyword delays the start of reveal animations.
 ```html
 <div data-sr='wait 0.5s'> Foo </div>
 ```
-**Note:** Delay affects animation *once* by default. You can configure different behavior, such as always delay or only on page load. (See [Configuration](https://github.com/julianlloyd/scrollReveal.js/wiki/Configuration).)
+
+>**Note:** Delay affects animation *once* by default. You can configure different behavior, such as always delay or only on page load. (See [Configuration](https://github.com/julianlloyd/scrollReveal.js/wiki/Configuration).)
 
 #### Reset
 The `reset` keyword controls whether or not reveal animations replay.
