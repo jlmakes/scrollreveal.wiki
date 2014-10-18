@@ -117,7 +117,9 @@ var config = { vFactor: 0.60 }
 #### Complete
 * `config.complete` expects **Function**
   * A callback function that fires when an animation completes.
+
 > **Note:** Animations that use `reset` do not complete.
+
 ```javascript
 var config = { complete: function( el ) {
   el.setAttribute('foo');
