@@ -81,7 +81,7 @@ var config = { opacity: 1 } // No fade effect.
 ```javascript
 var config = { mobile: false }
 ```
->**Note:** Mobile scroll events don’t always play nice. scrollReveal works on mobile, but animations may pause during scrolling. This appears to have been addressed in at least iOS 8.
+>**Note:** Mobile scroll events don’t always play nice. scrollReveal works on mobile, but animations may pause during scrolling. This appears to have been addressed in iOS 8.
 
 #### Reset
 * `config.reset` expects **Boolean**
