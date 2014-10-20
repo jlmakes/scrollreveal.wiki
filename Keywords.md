@@ -103,10 +103,10 @@ You can combine any keywords together to create (and easily manage) dynamic reve
 
 ```html
 <!-- Can you imagine what this looks like? -->
-<div data-sr='scale up 30% after 0.2s'> Foo </div>
-<div data-sr='scale up 25% after 0.4s'> Bar </div>
-<div data-sr='scale up 20% after 0.6s'> Bun </div>
-<div data-sr='scale up 15% after 0.8s'> Baz </div>
+<div data-sr='wait 0.2s then scale up 30%'> Foo </div>
+<div data-sr='wait 0.4s then scale up 25%'> Bar </div>
+<div data-sr='wait 0.6s then scale up 20%'> Bun </div>
+<div data-sr='wait 0.8s then scale up 15%'> Baz </div>
 ```
 
 #### Sugar (optional)
