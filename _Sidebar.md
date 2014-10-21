@@ -1,6 +1,6 @@
 ####— [[Getting Started]]
 ####— [[Keywords]]
 ####— [[Configuration]]
-####— Tips
+####— [[Tips]]
 ####— Quirks
 ####— Roadmap
