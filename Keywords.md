@@ -94,27 +94,10 @@ You can combine any keywords together to create (and easily manage) dynamic reve
 
 ```html
 <!-- Can you imagine what this looks like? -->
-<div data-sr='wait 0.2s then scale up 30%'> Foo </div>
-<div data-sr='wait 0.4s then scale up 25%'> Bar </div>
-<div data-sr='wait 0.6s then scale up 20%'> Bun </div>
-<div data-sr='wait 0.8s then scale up 15%'> Baz </div>
-```
-
-#### Sugar (optional)
-You can safely use various words (and commas) in your declarations for more readable language.
-
-- `from`
-- `the`
-- `and`
-- `then`
-- `but`
-- `with`
-- `please`
-
-```html
-<!-- Putting it all together... -->
-<div data-sr='wait 0.5s, then enter bottom and hustle 50px over 2s'> Foo </div>
-<div data-sr='enter from the top and scale up 30% over 1.5s please'> Bar </div>
+<div data-sr='wait 0.2s, scale up 30%'> Foo </div>
+<div data-sr='wait 0.4s, scale up 25%'> Bar </div>
+<div data-sr='wait 0.6s, scale up 20%'> Bun </div>
+<div data-sr='wait 0.8s, scale up 15%'> Baz </div>
 ```
 
 ***
