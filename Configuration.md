@@ -1,6 +1,6 @@
 Defaults
 --------
-All animations use the default configuration, unless otherwise overwritten by keywords inside a `data-sr` attribute. Let’s take a look at the entire scrollReveal.js default config object.
+All animations use the default configuration, unless otherwise overwritten by keywords inside a `data-sr` attribute. Let’s take a look at the entire scrollReveal default config object.
 
 ```JavaScript
 defaults: {
@@ -12,26 +12,27 @@ defaults: {
   easing:   'ease',
 
   scale:    { direction: 'up', power: '5%' },
+  rotate:   { x: 0, y: 0, z: 0 },
 
   opacity:  0,
   mobile:   false,
   reset:    false,
-  viewport: window.document.documentElement, // <HTML> element by default.
 
-  /**
-   *       'always' — delay every time an animation resets
-   *       'once'   — delay only the first time an animation reveals
-   *       'onload' - delay only for animations triggered by self.init()
-   */
+  //        Expects a reference to a DOM node (the <html> node by default)
+  //        which is used as the context when checking element visibility.
+  viewport: window.document.documentElement,
+
+  //        'always' — delay every time an animation resets
+  //        'onload' - delay only for animations triggered by first load
+  //        'once'   — delay only the first time an animation reveals
   delay:    'once',
 
-  /**
-   *        vFactor changes when an element is considered in the viewport;
-   *        the default requires 60% of an element be visible.
-   */
+  //        vFactor changes when an element is considered in the viewport.
+  //        The default value of 0.60 means 60% of an element must be
+  //        visible for its reveal animation to trigger.
   vFactor:  0.60,
 
-  complete: function( el ) {} // Note: reset animations do not complete.
+  complete: function( el ){} // Note: reset animations do not complete.
 }
 ```
 ### Using Your Own
