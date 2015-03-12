@@ -49,7 +49,6 @@ Simple, just pass your own `config` object to the scrollReveal constructor. What
     <script>
 
       var config = {
-
         easing: 'hustle',
         reset:  true,
         delay:  'onload',
