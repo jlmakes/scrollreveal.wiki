@@ -1,12 +1,3 @@
-Basics
-------
-What you enter into the `data-sr` attribute is parsed for specific words:
-
-- **Keywords** that expect to be followed by a **value**. (e.g. move 50px)
-- **Sugar** (optional) for fun and comprehension. (e.g. and, then, please, etc.)
-
-***
-
 #### Enter
 The `enter` keyword controls the vector origin (direction) of your animation.
 
