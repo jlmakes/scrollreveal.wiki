@@ -25,6 +25,30 @@ The `over` keyword sets the duration (in seconds) of your animation.
 <div data-sr='over 1.3s'> Bar </div>
 ```
 
+#### Flip
+The `flip` keyword is a rotation keyword, controlling rotation along the X axis (pitch).
+
+```html
+<div data-sr='flip 45deg'> Foo </div>
+<div data-sr='flip -90deg'> Bar </div>
+```
+
+#### Spin
+The `spin` keyword is a rotation keyword, controlling rotation along the Y axis (yaw).
+
+```html
+<div data-sr='spin 180deg'> Foo </div>
+<div data-sr='spin -30deg'> Bar </div>
+```
+
+#### Roll
+The `roll` keyword is a rotation keyword, controlling rotation along the Z axis (roll).
+
+```html
+<div data-sr='roll 15deg'> Foo </div>
+<div data-sr='roll -45deg'> Bar </div>
+```
+
 #### Scale
 The `scale` keyword allows you to change your elements size during reveal animations.
 
