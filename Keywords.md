@@ -87,6 +87,25 @@ The `reset` keyword controls whether or not reveal animations replay.
 <div data-sr='no reset'> Bar </div>
 ```
 
+#### View Factor
+The `vFactor` (with supported shorthand `vF`) keyword controls how much of this element must be within the viewport, before being animated.
+
+```html
+<!-- Reveals almost immediately -->
+<div data-sr='vFactor 0.1'> Foo </div>
+
+<!-- Reveal late -->
+<div data-sr='vFactor 0.8'> Bar </div>
+```
+
+#### Opacity
+The `opacity` keyword controls the elements starting opacity.
+
+```html
+<!-- Element starts half visible -->
+<div data-sr='opacity 0.5'> Foo </div>
+```
+
 ***
 
 Easing
