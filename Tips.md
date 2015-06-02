@@ -23,6 +23,31 @@ The nature of JavaScript, is that it runs after the request payload has returned
 ```
 >**Note:** It’s important to embed `[data-sr] { visibility: hidden; }` at the top of your document—*not just inside a linked CSS file*—otherwise your elements may still be visible momentarily while the client waits to receive and apply your CSS file(s).
 
+Add Perspective to 3D Rotations
+---
+As of version `2.3`, ScrollReveal supports 3d rotations. They work out of the box, but you may want to emphasize the 3d effect by applying a `perspective` property on a containing element.
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title> Bar </title>
+    
+    <style> .container { perspective: 1000px; } </style>
+
+  </head>
+  <body>
+
+    <div class="container">
+      <div data-sr="spin 60deg, roll 10deg"> Weeeee! </div>
+      <div data-sr="spin 45deg, roll 10deg"> Waahoo! </div>
+      <div data-sr="spin 30deg, roll 10deg"> Yippie! </div>
+    </div>
+
+  </body>
+</html>
+```
+
 ***
 
 More coming soon...
