@@ -2,5 +2,3 @@
 ####— [[Keywords]]
 ####— [[Configuration]]
 ####— [[Tips]]
-####— Quirks
-####— Roadmap
