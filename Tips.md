@@ -49,11 +49,3 @@ As of version `2.2`, ScrollReveal supports 3d rotations. They work out of the bo
   </body>
 </html>
 ```
-
-***
-
-More coming soon...
-
-***
-
-### Recommended Next: Quirks →
