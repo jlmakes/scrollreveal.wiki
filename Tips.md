@@ -9,7 +9,7 @@ Since we’re using `data-` attributes, we want to specify an HTML5 doctype befo
 ```
 Making Sure Your Elements Load Hidden
 ---
-The nature of JavaScript, is that it runs after the request payload has returned… and often, after the browser has already begun rendering content. This means, your elements *may be visible for a brief moment* before scrollReveal can run and apply the initial styles.
+The nature of JavaScript, is that it runs after the request payload has returned… and often, after the browser has already begun rendering content. This means, your elements may be visible momentarily before scrollReveal can run and apply the initial styles.
 
 ####It’s Easy
 
@@ -24,7 +24,7 @@ The nature of JavaScript, is that it runs after the request payload has returned
   </body>
 </html>
 ```
-**Note:** It’s important to embed `[data-sr] { visibility: hidden; }` at the top of your document, NOT inside a CSS file. Otherwise, your elements may be visible momentarily while your site loads.
+**Note:** It’s important to emphasize that `[data-sr] { visibility: hidden; }` should be at the top of your document, NOT inside a CSS file. Otherwise, your elements may still be visible momentarily while your site loads.
 
 ***
 
