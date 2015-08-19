@@ -24,7 +24,7 @@ The nature of JavaScript, is that it runs after the request payload has returned
   </body>
 </html>
 ```
->**Note:** It’s important to embed `[data-sr] { visibility: hidden; }` at the top of your document—*not just inside a linked CSS file*—otherwise your elements may still be visible momentarily while the client waits to receive and apply your CSS file(s).
+**Note:** It’s important to embed `[data-sr] { visibility: hidden; }` at the top of your document, NOT inside a CSS file. Otherwise, your elements may be visible momentarily while your site loads.
 
 ***
 
