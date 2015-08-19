@@ -11,7 +11,7 @@ Making Sure Your Elements Load Hidden
 ---
 The nature of JavaScript, is that it runs after the request payload has returned… and often, after the browser has already begun rendering content. This means, your elements may be visible momentarily before scrollReveal can run and apply the initial styles.
 
-####It’s Easy
+#### The Solution
 
 ```html
 <!DOCTYPE html>
