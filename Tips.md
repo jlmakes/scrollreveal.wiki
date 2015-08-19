@@ -17,7 +17,11 @@ The nature of JavaScript, is that it runs after the request payload has returned
 <!DOCTYPE html>
 <html>
   <head>
-    <style> [data-sr] { visibility: hidden; } </style>
+    <style>
+      [data-sr] {
+        visibility: hidden;
+      }
+    </style>
   </head>
   <body>
     <div data-sr> I will load hidden! </div>
@@ -33,22 +37,20 @@ Add Perspective to 3D Rotations
 As of version `2.2`, ScrollReveal supports 3d rotations. They work out of the box, but you may want to emphasize the 3d effect by applying a `perspective` property on a containing element.
 ```html
 <!DOCTYPE html>
-<html lang="en">
+<html>
   <head>
-    <meta charset="UTF-8">
-    <title> Bar </title>
-    
-    <style> .container { perspective: 1000px; } </style>
-
+    <style>
+      .container {
+        perspective: 1000px;
+      }
+    </style>
   </head>
   <body>
-
     <div class="container">
       <div data-sr="spin 60deg, roll 10deg"> Weeeee! </div>
       <div data-sr="spin 45deg, roll 10deg"> Waahoo! </div>
       <div data-sr="spin 30deg, roll 10deg"> Yippie! </div>
     </div>
-
   </body>
 </html>
 ```
