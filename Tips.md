@@ -1,3 +1,12 @@
+Don’t Forget The Doctype
+---
+Since we’re using `data-` attributes, we want to specify an HTML5 doctype before our opening `html` tag. (Credit @OEvgeny #169)
+```html
+<!DOCTYPE html>
+<html>
+  <body></body>
+</html>
+```
 Making Sure Your Elements Load Hidden
 ---
 The nature of JavaScript, is that it runs after the request payload has returned… and often, after the browser has already begun rendering content. This means, your elements *may be visible for a brief moment* before scrollReveal can run and apply the initial styles.
@@ -6,18 +15,12 @@ The nature of JavaScript, is that it runs after the request payload has returned
 
 ```html
 <!DOCTYPE html>
-<html lang="en">
+<html>
   <head>
-    <meta charset="UTF-8">
-    <title> Foo </title>
-    
     <style> [data-sr] { visibility: hidden; } </style>
-
   </head>
   <body>
-
     <div data-sr> I will load hidden! </div>
-
   </body>
 </html>
 ```
