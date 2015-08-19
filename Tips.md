@@ -1,6 +1,6 @@
 Don’t Forget The Doctype
 ---
-Since we’re using `data-` attributes, we want to specify an HTML5 doctype before our opening `html` tag. (Credit @OEvgeny #169)
+Since we’re using `data-` attributes, we want to specify an HTML5 doctype before our opening `html` tag.
 ```html
 <!DOCTYPE html>
 <html>
