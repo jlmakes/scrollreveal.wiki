@@ -3,7 +3,8 @@
 ***
 
 #### Special Thanks
-ScrollReveal was inspired by [cbpScroller.js](http://tympanus.net/codrops/2013/07/18/on-scroll-effect-layout/) from the talented [Manoela Ilic](https://twitter.com/crnacura).
+
+ScrollReveal was inspired by the talented [Manoela Ilic](https://twitter.com/crnacura) and her [cbpScroller.js](http://tympanus.net/codrops/2013/07/18/on-scroll-effect-layout/).
 
 ***
 
