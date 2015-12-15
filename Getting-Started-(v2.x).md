@@ -3,7 +3,7 @@ Installation
 
 [Download ScrollReveal (.ZIP)](https://github.com/jlmakes/scrollreveal.js/archive/v2.3.2.zip)
 
-Once you’ve got `scrollReveal.min.js` into your project’s JavaScript directory, let’s instantiate it!
+Once you’ve got `scrollReveal.min.js` into your JavaScript directory, let’s instantiate it!
 
 ```html
 <!DOCTYPE html>
