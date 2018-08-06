@@ -1,7 +1,3 @@
-#### Note: This is legacy (v2.x) documentation!
-
-***
-
 #### Enter
 The `enter` keyword controls the vector origin (direction) of your animation.
 
