@@ -1,7 +1,3 @@
-#### Note: This is legacy (v2.x) documentation!
-
-***
-
 Defaults
 --------
 All animations use the default configuration, unless otherwise overwritten by keywords inside a `data-sr` attribute. Let’s take a look at the entire scrollReveal default config object.
