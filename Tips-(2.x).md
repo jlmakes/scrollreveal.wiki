@@ -1,7 +1,3 @@
-#### Note: This is legacy (v2.x) documentation!
-
-***
-
 Don’t Forget The Doctype
 ---
 Since we’re using `data-` attributes, we want to specify an HTML5 doctype before our opening `html` tag. Without this, you may experience odd behavior ([#169](https://github.com/jlmakes/scrollReveal.js/issues/169#issuecomment-132464558)).
