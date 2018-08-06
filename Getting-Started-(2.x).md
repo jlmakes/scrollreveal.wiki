@@ -1,7 +1,3 @@
-#### Note: This is legacy (v2.x) documentation!
-
-***
-
 Installation
 ------------
 
