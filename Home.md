@@ -1,4 +1,4 @@
-<img align="right" height="300" src="https://scrollrevealjs.org/assets/docs.svg" alt="ring notebook and pencil">
+<img align="right" height="300" src="https://scrollrevealjs.org/img/spacer.gif">
 
 # Legacy Documentation
 
