@@ -1,4 +1,4 @@
-<img align="right" height="300" src="https://scrollrevealjs.org/img/spacer.gif">
+<img align="right" width="200" src="https://scrollrevealjs.org/img/spacer.gif">
 
 # Legacy Documentation
 
