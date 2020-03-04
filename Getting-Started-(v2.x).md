@@ -46,4 +46,4 @@ What you enter into the `data-sr` attribute is parsed for specific words:
 
 ***
 
-### Recommended Next: [Keywords →](https://github.com/julianlloyd/scrollReveal.js/wiki/Keywords)
+### Recommended Next: [Keywords →](https://github.com/jlmakes/scrollreveal/wiki/Keywords-(v2.x))
