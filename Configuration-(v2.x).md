@@ -129,4 +129,4 @@ var config = {
 ```
 ***
 
-### Recommended Next: [Tips →](https://github.com/julianlloyd/scrollReveal.js/wiki/Tips)
+### Recommended Next: [Tips →](https://github.com/jlmakes/scrollreveal/wiki/Tips-(v2.x))
