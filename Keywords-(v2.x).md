@@ -145,4 +145,4 @@ You can combine any keywords together to create (and easily manage) dynamic reve
 
 ***
 
-### Recommended Next: [Configuration →](https://github.com/julianlloyd/scrollReveal.js/wiki/Configuration)
+### Recommended Next: [Configuration →](https://github.com/jlmakes/scrollreveal/wiki/Configuration-(v2.x))
